@@ -66,7 +66,6 @@ Synth (Hetzner) ─tool call─> Companion (user's Mac)
 | `remote_messages_send`      | 3 | always-prompt | iMessage / SMS via Messages.app. |
 | `remote_messages_recent`    | 3 | always-prompt | Direct `chat.db` SQLite query. Needs FDA. |
 | `remote_browser`            | 4 | prompt        | Composite Chrome driver (navigate/snapshot/click/type/press/wait/screenshot/tabs/version/eval). |
-| `remote_flight_search`      | 5 | safe          | Search IATA-to-IATA flights via the `letsfg` CLI on the paired Mac. 1-2 min per call; scrapes multiple OTAs in parallel. |
 | `remote_subagent`           | 6 | always-prompt | Delegate a concrete coding mission to `claude -p` or `codex exec` on the paired Mac. Blocks up to 60 min. Returns transcript + git diff stat. |
 
 ## Platforms

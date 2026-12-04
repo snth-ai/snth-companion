@@ -107,7 +107,6 @@ func main() {
 	tools.RegisterContacts()
 	tools.RegisterMessages()
 	tools.RegisterBrowser() // general CDP browser (page browsing/viewing). Meeting joins still go through the synth Recall join_call, not Chrome.
-	tools.RegisterFlights()
 	tools.RegisterSubagent()
 	tools.RegisterYtDlp()
 	// Browser-based call-join (RegisterCallTools / chrome_join) stays unregistered:
